@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/exroeno-code/exroeno-code/main/assets/vexnova-profile-banner.png" alt="Vexnova Labs — a calm, forward-looking horizon" width="100%">
+
 # VEXNOVA LABS
 
 ### Useful ideas. Real-world progress.
@@ -32,6 +34,15 @@ We are exploring opportunities in digital-skills learning, business software, we
 - **Honest about status.** Distinguish what is available from what is still an idea.
 - **Human-led and responsible.** Protect privacy, respect people, and keep accountable decisions with people.
 - **Progress through learning.** Test assumptions, listen, improve, and follow through.
+
+## Social links
+
+<p align="center">
+  <a href="https://github.com/exroeno-code">GitHub</a> ·
+  <a href="https://www.instagram.com/vexontech_/">Instagram (@vexontech_)</a> ·
+  <a href="https://wa.me/254798303978">WhatsApp</a> ·
+  <a href="https://whatsapp.com/channel/0029VbBdXOUE50UiK6AMPy2u">WhatsApp Channel</a>
+</p>
 
 <div align="center">
 
