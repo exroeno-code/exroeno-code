@@ -1,58 +1,69 @@
 <div align="center">
 
-# VEXNOVA LABS
+# ENOSX
 
-### Useful ideas. Real-world progress.
+### Software • Technology • Practical Innovation
 
-**Practical ideas, carried through.**
+Building useful digital experiences, exploring responsible AI, and turning ideas into working software.
 
-<img alt="Stage: Concept and validation" src="https://img.shields.io/badge/STAGE-Concept%20%26%20Validation-6D28D9?style=for-the-badge">
-<img alt="Focus: Practical software" src="https://img.shields.io/badge/FOCUS-Practical%20Software-2563EB?style=for-the-badge">
-<img alt="Focus: Responsible AI" src="https://img.shields.io/badge/FOCUS-Responsible%20AI-0F766E?style=for-the-badge">
-<img alt="Exploring goods-based commerce" src="https://img.shields.io/badge/EXPLORING-Goods--Based%20Commerce-B45309?style=for-the-badge">
+[![GitHub](https://img.shields.io/badge/GitHub-exroeno--code-181717?style=flat-square&logo=github)](https://github.com/exroeno-code)
+[![Focus](https://img.shields.io/badge/Focus-Practical%20Software-2563EB?style=flat-square)](#what-im-working-toward)
+[![Interests](https://img.shields.io/badge/Interests-AI%20%7C%20Web%20%7C%20Systems-0F766E?style=flat-square)](#areas-of-interest)
 
 </div>
 
 ---
 
-## What we're exploring
+## About
 
-VEXON TECH is a proposed, builder-led venture exploring practical software, digital products, and responsible AI-enabled workflows—alongside responsible commercial trade in useful goods. We aim to start with real needs, communicate clearly, and build trust through follow-through rather than hype.
+I'm a technology-focused builder interested in software engineering, web applications, automation, and responsible uses of AI.
 
-## Project showcase
+I care about making technology useful: solving real problems, keeping products understandable, and improving them through testing and feedback.
 
-### VEXON TECH — venture direction
+## What I'm working toward
 
-An early-stage initiative focused on useful technology and responsible goods-based commerce.
+- **VEXNOVA LABS** — developing a practical technology venture around software and digital services.
+- **Useful products** — building and validating software that can serve real users, rather than shipping ideas without evidence.
+- **Responsible AI workflows** — exploring ways to make repetitive work simpler while keeping people informed and in control.
 
-**Status:** Concept development and validation. No VEXON product, service, or trade operation is represented here as generally available.
+## Featured work
 
-### AI assistant interface — exploratory preview
+| Project | What it is | Status |
+| --- | --- | --- |
+| [VEXVANO LABS website](https://github.com/exroeno-code/Vexvano-Labs) | Company website, service information, workstreams, onboarding, and Supabase-backed accounts. | In development |
+| [AI assistant preview](https://enosxai.vercel.app/) | An exploratory interface for an AI assistant. Its capabilities and launch readiness are still being validated. | Experimental |
 
-[Open the publicly viewable interface](https://enosxai.vercel.app/).
+> Project names, features, and availability can change as the work develops. Experimental projects are not presented as finished commercial services.
 
-The interface can be viewed online; its product name, capabilities, ownership, relationship to VEXON TECH, and launch readiness have not been confirmed. It is not presented here as a validated or generally available service.
+## Technology
 
-## Technologies under exploration
+Tools and technologies I work with or explore:
 
-These are **candidate tools for future prototypes**, not a confirmed production stack or a claim that VEXON TECH has shipped software using them.
+<p>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
+  <img alt="TanStack" src="https://img.shields.io/badge/TanStack-FF4154?style=flat-square">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
+</p>
 
-![TypeScript candidate](https://img.shields.io/badge/TypeScript-Candidate-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React candidate](https://img.shields.io/badge/React-Candidate-149ECA?style=flat-square&logo=react&logoColor=white)
-![Next.js candidate](https://img.shields.io/badge/Next.js-Candidate-111111?style=flat-square&logo=nextdotjs&logoColor=white)
-![Python candidate](https://img.shields.io/badge/Python-Candidate-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI candidate](https://img.shields.io/badge/FastAPI-Candidate-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL candidate](https://img.shields.io/badge/PostgreSQL-Candidate-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+## Principles
 
-## How we work
-
-- **Useful over impressive:** Start with a real need and prioritize clear utility.
-- **Trust before scale:** Be transparent about quality, pricing, availability, risks, and responsibilities.
-- **Build and learn:** Test assumptions, listen to users, and improve with evidence.
-- **Act responsibly:** Respect privacy, safety, law, product quality, and the people affected by our work.
-
-> “Trade” here means commercial goods activity—not forex, crypto, securities, investment advice, or other financial trading.
+- **Build for a reason.** Start with a real problem and a clear user.
+- **Be honest about progress.** Distinguish concepts, prototypes, pilots, and live products.
+- **Keep learning.** Test, measure, document, and improve.
+- **Use AI responsibly.** Protect privacy and keep meaningful human oversight.
+- **Prefer substance over hype.** Reliable work matters more than impressive claims.
 
 ---
 
-*VEXON TECH is a proposed venture. Legal structure, ownership, product scope, and commercial operations remain subject to founder confirmation and validation.*
+<div align="center">
+
+**Useful ideas. Real-world progress.**
+
+[Explore my repositories](https://github.com/exroeno-code?tab=repositories) · [View my profile](https://github.com/exroeno-code)
+
+</div>
