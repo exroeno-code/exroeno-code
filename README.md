@@ -1,69 +1,75 @@
 <div align="center">
 
-# ENOSX
+# ENOSX TECHNOLOGIES
 
-### Software • Technology • Practical Innovation
+### Empower your future with tech.
 
-Building useful digital experiences, exploring responsible AI, and turning ideas into working software.
+Software, digital services, practical technology, and learning — built around real needs.
 
 [![GitHub](https://img.shields.io/badge/GitHub-exroeno--code-181717?style=flat-square&logo=github)](https://github.com/exroeno-code)
-[![Focus](https://img.shields.io/badge/Focus-Practical%20Software-2563EB?style=flat-square)](#what-im-working-toward)
-[![Interests](https://img.shields.io/badge/Interests-AI%20%7C%20Web%20%7C%20Systems-0F766E?style=flat-square)](#areas-of-interest)
+[![Focus](https://img.shields.io/badge/Focus-Technology%20%26%20Software-2563EB?style=flat-square)](#what-i-do)
+[![Interests](https://img.shields.io/badge/Interests-AI%20%7C%20Web%20%7C%20Cybersecurity-0F766E?style=flat-square)](#technology)
 
 </div>
 
 ---
 
-## About
+## About ENOSX
 
-I'm a technology-focused builder interested in software engineering, web applications, automation, and responsible uses of AI.
+ENOSX Technologies is my technology brand. Its goal is to make technology more useful and accessible through digital products, technical services, and practical learning.
 
-I care about making technology useful: solving real problems, keeping products understandable, and improving them through testing and feedback.
+I'm building my skills and projects around software development, web technologies, automation, AI, and cybersecurity. I value clear engineering, useful results, and honest progress over hype.
 
-## What I'm working toward
+## What I do
 
-- **VEXNOVA LABS** — developing a practical technology venture around software and digital services.
-- **Useful products** — building and validating software that can serve real users, rather than shipping ideas without evidence.
-- **Responsible AI workflows** — exploring ways to make repetitive work simpler while keeping people informed and in control.
+- **Web development** — building websites and web applications.
+- **Programming and technology learning** — sharing practical computing knowledge and developing learning opportunities.
+- **Electronics and digital solutions** — exploring useful technology products and services.
+- **Cybersecurity** — learning and promoting responsible security practices.
+- **Software and AI** — experimenting with tools that solve real problems and improve workflows.
 
-## Featured work
+Service availability may vary as projects develop.
 
-| Project | What it is | Status |
+## Projects
+
+| Project | Description | Stage |
 | --- | --- | --- |
-| [VEXVANO LABS website](https://github.com/exroeno-code/Vexvano-Labs) | Company website, service information, workstreams, onboarding, and Supabase-backed accounts. | In development |
-| [AI assistant preview](https://enosxai.vercel.app/) | An exploratory interface for an AI assistant. Its capabilities and launch readiness are still being validated. | Experimental |
+| [ENOSX Technologies](https://enosxtech.vercel.app/) | My technology brand and services website. | Active development |
+| [ENOSX AI](https://enosxai.vercel.app/) | An AI assistant project and interface. | In development |
+| [VEXNOVA LABS](https://github.com/exroeno-code/Vexvano-Labs) | A separate venture exploring practical software and digital services. | In development |
 
-> Project names, features, and availability can change as the work develops. Experimental projects are not presented as finished commercial services.
+> ENOSX Technologies and VEXNOVA LABS are separate projects. Their identities, websites, and roadmaps should not be treated as interchangeable.
 
 ## Technology
 
-Tools and technologies I work with or explore:
-
 <p>
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
   <img alt="React" src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
   <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
-  <img alt="TanStack" src="https://img.shields.io/badge/TanStack-FF4154?style=flat-square">
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
 </p>
 
+These are technologies I use or explore; this list is not a claim that every project uses the entire stack.
+
 ## Principles
 
-- **Build for a reason.** Start with a real problem and a clear user.
-- **Be honest about progress.** Distinguish concepts, prototypes, pilots, and live products.
-- **Keep learning.** Test, measure, document, and improve.
-- **Use AI responsibly.** Protect privacy and keep meaningful human oversight.
-- **Prefer substance over hype.** Reliable work matters more than impressive claims.
+- **Useful over flashy.** Build things that solve actual problems.
+- **Learn by building.** Test ideas, study the fundamentals, and improve through practice.
+- **Responsible technology.** Respect privacy, security, and the people using the product.
+- **Honest progress.** Make clear what is experimental, in development, or ready to use.
+- **Keep improving.** Good work comes from consistency and attention to detail.
 
 ---
 
 <div align="center">
 
-**Useful ideas. Real-world progress.**
+**ENOSX TECHNOLOGIES — Empower your future with tech.**
 
-[Explore my repositories](https://github.com/exroeno-code?tab=repositories) · [View my profile](https://github.com/exroeno-code)
+[Visit ENOSX Technologies](https://enosxtech.vercel.app/) · [Explore my repositories](https://github.com/exroeno-code?tab=repositories)
 
 </div>
