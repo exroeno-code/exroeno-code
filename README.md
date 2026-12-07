@@ -4,55 +4,38 @@
 
 ### Useful ideas. Real-world progress.
 
-**Practical ideas, carried through.**
+**Practical digital services, built around real needs.**
 
-<img alt="Stage: Concept and validation" src="https://img.shields.io/badge/STAGE-Concept%20%26%20Validation-6D28D9?style=for-the-badge">
-<img alt="Focus: Practical software" src="https://img.shields.io/badge/FOCUS-Practical%20Software-2563EB?style=for-the-badge">
-<img alt="Focus: Responsible AI" src="https://img.shields.io/badge/FOCUS-Responsible%20AI-0F766E?style=for-the-badge">
-<img alt="Exploring goods-based commerce" src="https://img.shields.io/badge/EXPLORING-Goods--Based%20Commerce-B45309?style=for-the-badge">
+`KENYA` · `FOUNDER-LED` · `BUILDING WITH PURPOSE`
 
 </div>
 
 ---
 
-## What we're exploring
+## The company
 
-VEXON TECH is a proposed, builder-led venture exploring practical software, digital products, and responsible AI-enabled workflows—alongside responsible commercial trade in useful goods. We aim to start with real needs, communicate clearly, and build trust through follow-through rather than hype.
+Vexnova Labs is a founder-led venture from Kenya, directed by **Enosh Yeswa**. We explore practical digital services that help people and businesses work better—starting with clear problems, honest expectations, and useful outcomes.
 
-## Project showcase
+## Current focus
 
-### VEXON TECH — venture direction
+### AI Workflow Audit & Sprint
 
-An early-stage initiative focused on useful technology and responsible goods-based commerce.
+A human-led engagement to help a business understand repetitive work, identify suitable workflow improvements, and define a practical next step. Scope and delivery are agreed with each business.
 
-**Status:** Concept development and validation. No VEXON product, service, or trade operation is represented here as generally available.
+## In development and exploration
 
-### AI assistant interface — exploratory preview
-
-[Open the publicly viewable interface](https://enosxai.vercel.app/).
-
-The interface can be viewed online; its product name, capabilities, ownership, relationship to VEXON TECH, and launch readiness have not been confirmed. It is not presented here as a validated or generally available service.
-
-## Technologies under exploration
-
-These are **candidate tools for future prototypes**, not a confirmed production stack or a claim that VEXON TECH has shipped software using them.
-
-![TypeScript candidate](https://img.shields.io/badge/TypeScript-Candidate-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React candidate](https://img.shields.io/badge/React-Candidate-149ECA?style=flat-square&logo=react&logoColor=white)
-![Next.js candidate](https://img.shields.io/badge/Next.js-Candidate-111111?style=flat-square&logo=nextdotjs&logoColor=white)
-![Python candidate](https://img.shields.io/badge/Python-Candidate-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI candidate](https://img.shields.io/badge/FastAPI-Candidate-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL candidate](https://img.shields.io/badge/PostgreSQL-Candidate-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+We are exploring opportunities in digital-skills learning, business software, websites and automation, IT support, responsible AI, and immersive technology. These ideas are **not all available services**; we will share updates as work is validated and ready.
 
 ## How we work
 
-- **Useful over impressive:** Start with a real need and prioritize clear utility.
-- **Trust before scale:** Be transparent about quality, pricing, availability, risks, and responsibilities.
-- **Build and learn:** Test assumptions, listen to users, and improve with evidence.
-- **Act responsibly:** Respect privacy, safety, law, product quality, and the people affected by our work.
+- **Useful before flashy.** Start with a real need and make the next step clear.
+- **Honest about status.** Distinguish what is available from what is still an idea.
+- **Human-led and responsible.** Protect privacy, respect people, and keep accountable decisions with people.
+- **Progress through learning.** Test assumptions, listen, improve, and follow through.
 
-> “Trade” here means commercial goods activity—not forex, crypto, securities, investment advice, or other financial trading.
+<div align="center">
 
----
+**VEXNOVA LABS**  
+*Useful ideas. Real-world progress.*
 
-*VEXON TECH is a proposed venture. Legal structure, ownership, product scope, and commercial operations remain subject to founder confirmation and validation.*
+</div>
