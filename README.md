@@ -1,6 +1,6 @@
 <div align="center">
 
-# VEXONOVA LABS
+# VEXNOVA LABS
 
 ### Useful ideas. Real-world progress.
 
