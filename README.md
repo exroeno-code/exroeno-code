@@ -39,7 +39,7 @@ We are exploring opportunities in digital-skills learning, business software, we
 
 <p align="center">
   <a href="https://github.com/exroeno-code">GitHub</a> ·
-  <a href="https://www.instagram.com/vexontech_/">Instagram (@vexontech_)</a> ·
+  <a href="https://www.instagram.com/vexnovalabs/">Instagram (@vexnovalabs)</a> ·
   <a href="https://wa.me/254798303978">WhatsApp</a> ·
   <a href="https://whatsapp.com/channel/0029VbBdXOUE50UiK6AMPy2u">WhatsApp Channel</a>
 </p>
