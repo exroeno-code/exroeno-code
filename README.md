@@ -1,52 +1,80 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/exroeno-code/exroeno-code/main/assets/vexnova-profile-banner.png" alt="Vexnova Labs — a calm, forward-looking horizon" width="100%">
+<img src="https://raw.githubusercontent.com/exroeno-code/exroeno-code/main/assets/vexnova-profile-banner.png" alt="VEXNOVA LABS" width="100%">
 
-# VEXNOVA LABS
+# ENOSH YESWA
 
-### Useful ideas. Real-world progress.
+### Founder & Director, VEXNOVA LABS
 
-**Practical digital services, built around real needs.**
+**Building useful digital solutions with purpose.**
 
-`KENYA` · `FOUNDER-LED` · `BUILDING WITH PURPOSE`
+[ VEXNOVA LABS ](https://vexnovalabs.vercel.app) · Kenya
 
 </div>
 
 ---
 
-## The company
+## About me
 
-Vexnova Labs is a founder-led venture from Kenya, directed by **Enosh Yeswa**. We explore practical digital services that help people and businesses work better—starting with clear problems, honest expectations, and useful outcomes.
+I'm **Enosh Yeswa**, a Kenyan founder building **VEXNOVA LABS**, a founder-led venture focused on practical digital services, responsible technology, and ideas that address real-world needs.
 
-## Current focus
+My approach is simple: understand the problem, set honest expectations, and work toward an outcome that is genuinely useful.
 
-### AI Workflow Audit & Sprint
-
-A human-led engagement to help a business understand repetitive work, identify suitable workflow improvements, and define a practical next step. Scope and delivery are agreed with each business.
-
-## In development and exploration
-
-We are exploring opportunities in digital-skills learning, business software, websites and automation, IT support, responsible AI, and immersive technology. These ideas are **not all available services**; we will share updates as work is validated and ready.
-
-## How we work
-
-- **Useful before flashy.** Start with a real need and make the next step clear.
-- **Honest about status.** Distinguish what is available from what is still an idea.
-- **Human-led and responsible.** Protect privacy, respect people, and keep accountable decisions with people.
-- **Progress through learning.** Test assumptions, listen, improve, and follow through.
-
-## Social links
-
-<p align="center">
-  <a href="https://github.com/exroeno-code">GitHub</a> ·
-  <a href="https://www.instagram.com/vexnovalabs/">Instagram (@vexnovalabs)</a> ·
-  <a href="https://wa.me/254798303978">WhatsApp</a> ·
-  <a href="https://whatsapp.com/channel/0029VbBdXOUE50UiK6AMPy2u">WhatsApp Channel</a>
-</p>
+## VEXNOVA LABS
 
 <div align="center">
 
-**VEXNOVA LABS**  
+### Useful ideas. Real-world progress.
+
+**Practical digital services, built around real needs.**
+
+</div>
+
+VEXNOVA LABS explores ways to help people and businesses work better through thoughtful technology. Our current focus is the **AI Workflow Audit & Sprint**, a human-led engagement that helps a business:
+
+- Understand repetitive work and everyday workflow challenges.
+- Identify where automation or AI may be appropriate.
+- Define a practical, clearly scoped next step.
+
+We are also exploring digital-skills learning, business software, websites and automation, IT support, responsible AI, and immersive technology. These are areas of exploration, not a claim that every service is currently available.
+
+**Explore the company:** [VEXNOVA LABS website](https://vexnovalabs.vercel.app) · [VEXNOVA LABS on GitHub](https://github.com/exroeno-code)
+
+## Selected projects
+
+| Project | Focus |
+|---|---|
+| [VEXNOVA LABS](https://github.com/exroeno-code/Vexnova-main-) | Company website and digital presence |
+| [VEXNOVA Intelligence](https://github.com/exroeno-code/vexnova-ai) | AI and agent-workflow engineering |
+| [VXLM](https://github.com/exroeno-code/vexnova-vxlm) | Experimental language-model research |
+| [VEXNOVA Skills Archive](https://github.com/exroeno-code/AI-skills-vexnovalabs) | Practical skills and working guidance for AI-assisted projects |
+
+Some projects are experimental or in development. Their inclusion here does not imply commercial availability.
+
+## Principles
+
+- **Useful before flashy:** solve a real problem and make the outcome clear.
+- **Responsible by design:** respect privacy and keep important decisions accountable to people.
+- **Honest communication:** explain what is ready, what is being tested, and what remains an idea.
+- **Learn and improve:** test assumptions, listen to feedback, and refine the work.
+
+## Connect
+
+I'm open to thoughtful conversations, collaboration, and ideas around practical technology and responsible digital innovation.
+
+- **GitHub:** [@exroeno-code](https://github.com/exroeno-code)
+- **VEXNOVA LABS website:** [vexnovalabs.vercel.app](https://vexnovalabs.vercel.app)
+- **Instagram | VEXNOVA LABS:** [@vexnoalabs](https://www.instagram.com/vexnoalabs/)
+- **Instagram | VIBERMOTION:** [@vibermotion_](https://www.instagram.com/vibermotion_/)
+- **WhatsApp:** [Message Enosh](https://wa.me/254798303978)
+- **VEXNOVA WhatsApp Channel:** [Follow updates](https://whatsapp.com/channel/0029VbBdXOUE50UiK6AMPy2u)
+
+---
+
+<div align="center">
+
+**ENOSH YESWA · VEXNOVA LABS**
+
 *Useful ideas. Real-world progress.*
 
 </div>
