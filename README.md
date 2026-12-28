@@ -60,7 +60,7 @@ Other areas being explored include digital-skills learning, business software, w
 | [VEXNOVA LABS](https://github.com/exroeno-code/Vexnova-main-) | Company website and digital presence | Active company project |
 | [VEXNOVA Intelligence](https://github.com/exroeno-code/vexnova-ai) | AI agents and workflow engineering | In development |
 | [VXLM](https://github.com/exroeno-code/vexnova-vxlm) | Experimental language-model research | Research experiment |
-| [VEXNOVA Skills Archive](https://github.com/exroeno-code/AI-skills-vexnovalabs) | Skills and working guidance for AI-assisted projects | Knowledge archive |
+| [VEXNOVA Skills Archive](https://github.com/exroeno-code/Vexnovalabs-A-Skills) | Skills and working guidance for AI-assisted projects | Knowledge archive |
 
 Some projects are experimental or in development. Their inclusion here does not imply commercial availability.
 
@@ -117,3 +117,8 @@ I'm open to thoughtful conversations, collaboration, and ideas around practical 
 <sub>Made in Kenya 🇰🇪 · Building with purpose</sub>
 
 </div>
+
+
+## AI agent workflow
+
+All AI agents and delegated workers must read this repository's [AGENTS.md](AGENTS.md) before substantive work and consult the current [VEXNOVA LABS Skills Archive](https://github.com/exroeno-code/Vexnovalabs-A-Skills). The required skills-first workflow, verification rules, and project boundaries are defined there.
