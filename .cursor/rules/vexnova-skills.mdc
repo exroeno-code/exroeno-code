@@ -1,0 +1,6 @@
+---
+description: Mandatory VEXNOVA LABS repository skill preflight
+alwaysApply: true
+---
+
+Before any substantive work or task-specific answer, read the root `AGENTS.md` completely. Access https://github.com/exroeno-code/Vexnovalabs-A-Skills on current `main`; read its `docs/UNIVERSAL-AGENT-RULE.md`, policy, complete index, mandatory routing skill, and every selected specialist `SKILL.md` in full. Pass this requirement to all delegated agents. If archive access fails, stop and report the blocker. Apply the skills, verify the result, and report skills actually used and limitations.
