@@ -1,124 +1,85 @@
-<div align="center">
 
-<img src="https://raw.githubusercontent.com/exroeno-code/exroeno-code/main/assets/vexnova-profile-banner.png" alt="VEXNOVA LABS" width="100%">
+<p align="center">
+  <img src="assets/banner.png" alt="Vexnova Labs — Engineering intelligence for a world beyond limits." width="100%" />
+</p>
 
-# ENOSH YESWA
+<h1 align="center">Enosh Yeswa · Vexnova Labs</h1>
 
-### Founder & Director · VEXNOVA LABS
+<p align="center">
+  <strong>Engineering intelligence for a world beyond limits.</strong><br />
+  Practical AI, intelligent automation, dependable software &amp; IT systems — built in Kenya.
+</p>
 
-**Building useful digital solutions with purpose.**
-
-[![Website](https://img.shields.io/badge/VEXNOVA%20LABS-Visit%20Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vexnovalabs.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Explore%20Projects-181717?style=for-the-badge&logo=github)](https://github.com/exroeno-code)
-[![Instagram VEXNOVA](https://img.shields.io/badge/Instagram-%40vexnoalabs-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/vexnoalabs/)
-[![Instagram VIBERMOTION](https://img.shields.io/badge/Instagram-%40vibermotion__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/vibermotion_/)
-
-**KENYA · FOUNDER-LED · BUILDING WITH PURPOSE**
-
-</div>
+<p align="center">
+  <a href="https://vexnovalabs.vercel.app">Website</a> ·
+  <a href="https://github.com/exroeno-code?tab=repositories">Repositories</a> ·
+  <a href="mailto:vexnovaservice@gmail.com">Email</a> ·
+  <a href="https://instagram.com/vexnoalabs">Instagram</a>
+</p>
 
 ---
 
 ## About
 
-I'm **Enosh Yeswa**, a Kenyan founder building **VEXNOVA LABS**, a founder-led venture focused on practical digital services, responsible technology, and ideas that address real-world needs.
+I'm **Enosh Yeswa**, Founder & Director of **Vexnova Labs** — a founder-led venture in Kenya building practical digital systems, responsible AI workflows, and dependable software around real organizational needs.
 
-I believe good technology starts with understanding the problem. My work focuses on clear thinking, honest expectations, and useful outcomes.
+Good technology starts with understanding the problem. Our work centers on clear thinking, honest expectations about what is live versus experimental, and measurable real-world progress.
 
-## VEXNOVA LABS
+## Current Focus: AI Workflow Audit & Sprint
 
-<div align="center">
+A human-led engagement that helps organizations:
 
-### Useful ideas. Real-world progress.
+- Map repetitive work and everyday operational bottlenecks.
+- Identify where automation or AI is genuinely appropriate (and where simpler software wins).
+- Scope a practical, low-risk next step with clear human oversight.
 
-*Practical digital services, built around real needs.*
+## Divisions
 
-</div>
-
-VEXNOVA LABS explores ways to help people and businesses work better through thoughtful technology.
-
-### Current focus: AI Workflow Audit & Sprint
-
-A human-led engagement that helps a business:
-
-1. **Understand** repetitive work and everyday workflow challenges.
-2. **Identify** where automation or AI may be appropriate.
-3. **Plan** a practical, clearly scoped next step.
-
-Other areas being explored include digital-skills learning, business software, websites and automation, IT support, responsible AI, and immersive technology. These are areas of exploration, not a claim that every service is currently available.
-
-<div align="center">
-
-[![Explore VEXNOVA](https://img.shields.io/badge/EXPLORE-VEXNOVA%20LABS-2563EB?style=for-the-badge)](https://vexnovalabs.vercel.app)
-
-</div>
-
-## Featured work
-
-| Project | What it explores | Status |
+| # | Division | Focus |
 |---|---|---|
-| [VEXNOVA LABS](https://github.com/exroeno-code/Vexnova-main-) | Company website and digital presence | Active company project |
-| [VEXNOVA Intelligence](https://github.com/exroeno-code/vexnova-ai) | AI agents and workflow engineering | In development |
-| [VXLM](https://github.com/exroeno-code/vexnova-vxlm) | Experimental language-model research | Research experiment |
-| [VEXNOVA Skills Archive](https://github.com/exroeno-code/Vexnovalabs-A-Skills) | Skills and working guidance for AI-assisted projects | Knowledge archive |
+| 01 | **Software Engineering & Development** | Custom websites, e-commerce, customer portals, and REST/GraphQL APIs. |
+| 02 | **Intelligent Automation & AI** | Workflow automation, private RAG systems, WhatsApp/email triage, and team training. |
+| 03 | **Cybersecurity & Digital Protection** | Security assessments, network hardening, backups, uptime, and identity controls. |
+| 04 | **Research & Innovation** | Compact language models, rapid prototyping, and edge benchmarks. |
+| 05 | **Digital Transformation & Advisory** | Technology roadmaps, cloud optimization, and ongoing IT care. |
 
-Some projects are experimental or in development. Their inclusion here does not imply commercial availability.
+## Repository Ecosystem
 
-## Areas of interest
+| Repository | Description | Status |
+|---|---|---|
+| [Vexnova-home](https://github.com/exroeno-code/Vexnova-home) | Company website, five-division portfolio, enquiries, and Supabase-backed `/account` portal. | Active |
+| [Vexnova-client-app](https://github.com/exroeno-code/Vexnova-client-app) | Official customer-facing Android app for projects, milestones, requests, and support. | Preview (M1) |
+| [vexnova-one](https://github.com/exroeno-code/vexnova-one) | Agentic business-management platform with human-controlled operations. | Proprietary / R&D |
+| [vexnova-vxlm](https://github.com/exroeno-code/vexnova-vxlm) | `VXLM Tiny` — independent GPT-style byte-level language model R&D prototype (PyTorch → GGUF). | Research |
+| [Vexnovalabs-A-Skills](https://github.com/exroeno-code/Vexnovalabs-A-Skills) | Curated library of 453 indexed `SKILL.md` agent skills, workflows, and developer resources. | Active Archive |
+| [Vexnova-trade-llm](https://github.com/exroeno-code/Vexnova-trade-llm) | Trading and language-model exploration workspace. | Early Scaffold |
 
-<div align="center">
-
-![Artificial Intelligence](https://img.shields.io/badge/AI-Responsible%20Applications-7C3AED?style=flat-square)
-![Automation](https://img.shields.io/badge/Workflow-Automation-0F766E?style=flat-square)
-![Web](https://img.shields.io/badge/Web-Digital%20Experiences-2563EB?style=flat-square)
-![Learning](https://img.shields.io/badge/Digital-Skills%20Learning-D97706?style=flat-square)
-![Research](https://img.shields.io/badge/Technology-Research-475569?style=flat-square)
-
-</div>
+> Some repositories are experimental, early previews, or private/proprietary initiatives. Listing them here does not imply commercial availability unless officially announced by Vexnova Labs.
 
 ## Principles
 
-- **Useful before flashy:** solve a real problem and make the outcome clear.
-- **Responsible by design:** respect privacy and keep important decisions accountable to people.
-- **Honest communication:** explain what is ready, what is being tested, and what remains an idea.
-- **Learn and improve:** test assumptions, listen to feedback, and refine the work.
-
-## GitHub activity
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=exroeno-code&theme=transparent&hide_border=true)](https://github.com/exroeno-code)
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=exroeno-code&show_icons=true&hide_border=true&theme=transparent&rank_icon=github)](https://github.com/exroeno-code)
-
-</div>
-
-<sub>GitHub activity cards are generated by third-party services and may occasionally be unavailable.</sub>
+- **Useful before flashy:** Solve a real problem and make the outcome clear.
+- **Responsible by design:** Respect privacy and keep consequential decisions accountable to people.
+- **Honest communication:** Distinguish clearly between live services, active development, and concepts.
+- **Learn and improve:** Test assumptions, listen to feedback, and refine continuously.
 
 ## Connect
 
-I'm open to thoughtful conversations, collaboration, and ideas around practical technology and responsible digital innovation.
-
-- **GitHub:** [@exroeno-code](https://github.com/exroeno-code)
 - **Website:** [vexnovalabs.vercel.app](https://vexnovalabs.vercel.app)
-- **Instagram · VEXNOVA LABS:** [@vexnoalabs](https://www.instagram.com/vexnoalabs/)
-- **Instagram · VIBERMOTION:** [@vibermotion_](https://www.instagram.com/vibermotion_/)
-- **WhatsApp:** [Message Enosh](https://wa.me/254798303978)
-- **VEXNOVA WhatsApp Channel:** [Follow updates](https://whatsapp.com/channel/0029VbBdXOUE50UiK6AMPy2u)
+- **Email:** `vexnovaservice@gmail.com`
+- **GitHub:** [@exroeno-code](https://github.com/exroeno-code)
+- **Instagram (Vexnova Labs):** `@vexnoalabs`
+- **Instagram (VIBERMOTION):** `@vibermotion_`
 
 ---
 
-<div align="center">
+## AI Agent Workflow
 
-### ENOSH YESWA · VEXNOVA LABS
+All AI agents and delegated workers operating in this repository must read [`AGENTS.md`](./AGENTS.md) before substantive work and consult the current [Vexnova Labs Skills Archive](https://github.com/exroeno-code/Vexnovalabs-A-Skills). The required skills-first workflow, verification rules, and project boundaries are defined there.
 
-**Useful ideas. Real-world progress.**
+---
 
-<sub>Made in Kenya 🇰🇪 · Building with purpose</sub>
-
-</div>
-
-
-## AI agent workflow
-
-All AI agents and delegated workers must read this repository's [AGENTS.md](AGENTS.md) before substantive work and consult the current [VEXNOVA LABS Skills Archive](https://github.com/exroeno-code/Vexnovalabs-A-Skills). The required skills-first workflow, verification rules, and project boundaries are defined there.
+<p align="center">
+  <strong>Vexnova Labs</strong> · Founded by Enosh Yeswa · Made in Kenya 🇰🇪<br />
+  <em>Engineering intelligence for a world beyond limits.</em>
+</p>
